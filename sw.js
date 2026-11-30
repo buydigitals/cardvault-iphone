@@ -1,6 +1,6 @@
 // Card Vault offline support: keeps the app files on the phone so it opens without internet.
 // Card data is never handled here; it stays encrypted in the app's local storage.
-const CACHE = "cardvault-v2";
+const CACHE = "cardvault-v3";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", e => {
