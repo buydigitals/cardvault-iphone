@@ -417,7 +417,7 @@ function balanceHTML(){
   const d = balances.updated ? new Date(balances.updated) : null;
   const when = d ? d.toLocaleDateString("en-GB", {day:"numeric", month:"short", year:"numeric"}) + ", " + d.toLocaleTimeString("en-US", {hour:"numeric", minute:"2-digit"}) : "";
   return `<div class="bal">
-    <div class="bal-head"><b>My balance</b><div class="acts">
+    <div class="bal-head"><b>My Account Balance</b><div class="acts">
       ${set.length ? `<button id="balEye">${hidden ? "Show" : "Hide"}</button>` : ""}
 </div></div>
     ${rows}
